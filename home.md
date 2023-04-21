@@ -9,9 +9,10 @@ Mirrors of this repository:
 - https://gitlab.com/pokotilenko/packaging/pnp4nagios/-/wikis
 - https://github.com/pokotilenko/pnp4nagios/wiki
 
-The goal of this repository is to address some issues with upstream versions and add some features for the following project:
+The goal of this repository is to address some issues with upstream versions and add some features for the **Nagios plugin multiquery library** (libnagios-plugin-mq) project which is available at:
 
-- **Nagios plugin multiquery library** ([libnagios-plugin-mq](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq))
+- gitlab.com: [project/readme](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq), [issues](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq/-/issues), [wiki/documentation](https://gitlab.com/pokotilenko/monitoring/libs/libnagios-plugin-mq/-/wikis)
+- github.com: [project/readme](https://github.com/pokotilenko/libnagios-plugin-mq), [wiki/documentation](https://github.com/pokotilenko/libnagios-plugin-mq/wiki)
 
 Fixes and features:
 - Support working behind proxy (HTTP_X_FORWARDED_PROTO). Add JS variables to be better controllable from SSI JS. Add ID and Title to each graph image. Add "Loading..." text to popup.
