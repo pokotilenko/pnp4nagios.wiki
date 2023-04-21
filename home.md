@@ -6,8 +6,8 @@ https://github.com/lingej/pnp4nagios
 
 Mirrors of this repository:
 
-- https://gitlab.com/pokotilenko/packaging/pnp4nagios/-/wikis
-- https://github.com/pokotilenko/pnp4nagios/wiki
+- gitlab.com: [project](https://gitlab.com/pokotilenko/packaging/pnp4nagios), [wiki](https://gitlab.com/pokotilenko/packaging/pnp4nagios/-/wikis)
+- github.com: [project](https://github.com/pokotilenko/pnp4nagios), [wiki](https://github.com/pokotilenko/pnp4nagios/wiki)
 
 The goal of this repository is to address some issues with upstream versions and add some features for the **Nagios plugin multiquery library** (libnagios-plugin-mq) project which is available at:
 
