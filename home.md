@@ -27,8 +27,8 @@ Tags:
 
 | Description | Tag |
 |---------|-----------------------|
-| Source tag with fixes and features | [release/0.6.26+pokotilenko+20230319+ca9dd94](https://gitlab.com/pokotilenko/packaging/pnp4nagios/-/tree/release/0.6.26+pokotilenko+20230319+ca9dd94?ref_type=tags) |
-| Debian source tag | [debian/0.6.26+pokotilenko+20230319+ca9dd94-1](https://gitlab.com/pokotilenko/packaging/pnp4nagios/-/tree/debian/0.6.26+pokotilenko+20230319+ca9dd94-1?ref_type=tags) |
+| Source tag with fixes and features | release/0.6.26+pokotilenko+20230319+ca9dd94 |
+| Debian source tag | debian/0.6.26+pokotilenko+20230319+ca9dd94-1 |
 
 # Installation from packages (Debian/Ubuntu)
 
